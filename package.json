@@ -49,7 +49,7 @@
     "prettier": "2.8.1",
     "prettier-plugin-astro": "0.7.2",
     "sharp": "0.31.3",
-    "vite": "4.0.4",
+    "vite": "6.4.2",
     "vitest": "0.26.3",
     "wrangler": "2.6.2"
   },
